@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hidden_gems/01_skeleton_dashboard/ui/dashboard_screen.dart';
+import 'package:flutter_hidden_gems/02_3d_configurator/ui/configurator_screen.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 void main() {
@@ -18,7 +19,7 @@ class HiddenGemsApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blueGrey),
         useMaterial3: true,
       ),
-      home: const DashboardScreen(),
+      home: const ConfiguratorScreen(),
     );
   }
 }
